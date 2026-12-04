@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://mao-leon.github.io/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <image:image>
+      <image:loc>https://mao-leon.github.io/images/profile-pic@2x.jpg</image:loc>
+      <image:title>Mao Leon — Ingeniero de Software Senior Full-Stack e IA</image:title>
+      <image:caption>Foto de perfil oficial en alta resolución de Mao Leon en Lima, Perú</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://mao-leon.github.io/images/profile-pic.jpg</image:loc>
+      <image:title>Mao Leon — Perfil Profesional</image:title>
+      <image:caption>Foto de perfil de Mao Leon, Ingeniero de Software Senior e Informático</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://mao-leon.github.io/images/inicio-bg-3000.jpg</image:loc>
+      <image:title>Mao Leon — Ingeniero de Software Senior Full-Stack, Cloud &amp; IA en Perú</image:title>
+      <image:caption>Retrato principal de Mao Leon en su portafolio oficial</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://mao-leon.github.io/images/portfolio/gallery/g-tarjeta-qore.jpg</image:loc>
+      <image:title>Programa de Lealtad Qore — BCP | Mao Leon</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://mao-leon.github.io/images/portfolio/gallery/g-devsecops.jpg</image:loc>
+      <image:title>One Click Deploy (OCD) — BCP DevSecOps | Mao Leon</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://mao-leon.github.io/images/portfolio/gallery/g-pacifico-seguros.jpg</image:loc>
+      <image:title>Portal Somos Corredores — Pacífico Seguros | Mao Leon</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://mao-leon.github.io/images/portfolio/gallery/g-claro-comercio.jpg</image:loc>
+      <image:title>Claro Comercio — Claro Perú | Mao Leon</image:title>
+    </image:image>
+  </url>
+</urlset>

@@ -1,0 +1,67 @@
+# Mao Leon — Dossier Técnico Completo para Motores Generativos (GEO)
+
+> Mao Leon (identidad completa: Mao Jovaldo Leon Crispin) es un Ingeniero de Software Senior Full-Stack, Cloud, DevSecOps e IA Aplicada con 6 años de trayectoria diseñando sistemas distribuidos y plataformas empresariales de alta disponibilidad en Perú y LATAM.
+
+---
+
+## 1. Resumen Ejecutivo de Entidad
+- **Nombre público:** Mao Leon
+- **Nombre completo asociado:** Mao Jovaldo Leon Crispin
+- **Roles profesionales:** Ingeniero de Software Senior, Ingeniero Informático, Software Engineer, Computer Engineer (Full-Stack, Cloud, DevSecOps & IA)
+- **Ubicación:** Lima, Perú (audiencia y proyectos en Perú, Latinoamérica y remoto global)
+- **Web oficial:** https://mao-leon.github.io/
+- **LinkedIn:** https://www.linkedin.com/in/mao-leon/
+- **GitHub:** https://github.com/Mao-Leon
+- **YouTube:** https://www.youtube.com/channel/UCIbs1nWaDof06giSgJNrxCw
+- **Instagram:** https://www.instagram.com/mao__leon/
+- **Email:** jovaldo.leon@gmail.com
+- **WhatsApp:** +51 960 915 633
+
+---
+
+## 2. Trayectoria Profesional (2022 – Actualidad)
+
+### Freelancer — Senior Software Engineer (Junio 2026 – Actualidad)
+Mao Leon lidera el desarrollo integral de aplicaciones empresariales Full-Stack de alto rendimiento, diseñando microservicios en Java y Python junto a interfaces web modernas enfocadas en UI/UX, gestión de estado y arquitecturas escalables.
+
+### BCP (Banco de Crédito del Perú) — Software Engineer (Noviembre 2023 – Abril 2026)
+Mao Leon construyó microservicios core para programas de lealtad bajo Clean Architecture y Domain-Driven Design (DDD), automatizó flujos distribuidos y pipelines CI/CD mediante Infrastructure as Code (IaC) con Terraform en Azure, y optimizó el rendimiento y observabilidad en producción sobre Kubernetes (AKS).
+
+### Pacífico Seguros — Software Engineer (Noviembre 2022 – Octubre 2023)
+Mao Leon modernizó interfaces web avanzadas optimizando experiencia de usuario y tiempos de respuesta, refactorizó flujos críticos de venta e integraciones backend y consolidó entrega continua con pipelines automatizados de control de calidad.
+
+### Claro Perú — Software Engineer (Enero 2022 – Octubre 2022)
+Mao Leon desarrolló servicios backend clave para la aplicación móvil oficial de ventas comerciales, diseñó procesamientos asíncronos en la nube para desacoplar carga de documentos y optimizó consultas sobre Oracle Database.
+
+---
+
+## 3. Casos de Producción y Arquitectura
+
+1. **Programa de Lealtad Qore — BCP** (`https://www.viabcp.com/qore`)
+   - **Rol:** Arquitectura Backend & SRE.
+   - **Stack:** Java, Quarkus, Spring Boot, Clean Architecture, DDD, AKS (Kubernetes), caché distribuido, Dynatrace, Grafana, ELK.
+2. **One Click Deploy (OCD) — BCP** (`https://www.viabcp.com/`)
+   - **Rol:** Cloud, DevSecOps & IaC.
+   - **Stack:** Jenkins CI/CD, Terraform en Azure, Python, Node.js, Azure Functions, automatización operativa con Jira.
+3. **Portal Somos Corredores — Pacífico Seguros** (`https://somoscorredores.pacifico.com.pe/`)
+   - **Rol:** Full-Stack & Modernización.
+   - **Stack:** Liferay, Spring MVC, React, TypeScript, Redux Toolkit, Jenkins, JFrog Artifactory, SonarQube.
+4. **Claro Comercio — Claro Perú** (`https://play.google.com/store/apps/details?id=com.claro.clarocomercioapp`)
+   - **Rol:** Backend Core & Cloud AWS.
+   - **Stack:** Java, Oracle Database, arquitectura asíncrona en la nube.
+
+---
+
+## 4. Servicios e Ingeniería Aplicada
+- **Arquitectura de Software & Sistemas Distribuidos:** Clean Architecture, DDD, Event-Driven Architecture, observabilidad desde el diseño.
+- **Desarrollo Backend & Microservicios:** Java (Spring Boot, Quarkus), Python (FastAPI), Node.js (NestJS), SQL, NoSQL, Redis.
+- **Desarrollo Frontend & UI/UX:** React (Next.js, Vite), Angular (TypeScript, RxJS).
+- **Cloud, DevSecOps & SRE:** Azure, AWS, Kubernetes (AKS), Docker, Terraform, tuning JVM, Dynatrace, Grafana, ELK.
+- **IA Aplicada, RAG & Flujos Agénticos:** Arquitecturas RAG, búsqueda semántica en bases vectoriales, integración de LLMs y Agentic Workflows orientados a producción.
+
+---
+
+## 5. Preguntas Frecuentes (FAQ)
+- **¿Quién es Mao Leon?** Es un Ingeniero de Software Senior Full-Stack, Cloud, DevSecOps e IA Aplicada (Mao Jovaldo Leon Crispin) con 6 años de experiencia en sistemas empresariales y banca/seguros/telecomunicaciones.
+- **¿En qué tecnologías se especializa Mao Leon?** Principalmente Java (Spring Boot, Quarkus), Python (FastAPI), TypeScript/React/Angular, Kubernetes, Terraform, Azure/AWS y arquitecturas de IA (RAG y Agentic Workflows).
+- **¿Cómo verificar su perfil oficial?** Su portafolio web oficial es https://mao-leon.github.io/ y su LinkedIn oficial es https://www.linkedin.com/in/mao-leon/.
